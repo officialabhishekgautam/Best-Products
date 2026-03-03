@@ -1,0 +1,45 @@
+{
+  "total_products": 22,
+  "products_skipped": 1357,
+  "scraped_at": "2026-03-04T03:46:31.773163",
+  "source": "nykaa",
+  "category": "shampoo",
+  "statistics": {
+    "with_ingredients": 22,
+    "with_images": 22,
+    "with_rating": 22,
+    "with_description": 22,
+    "in_stock": 22
+  },
+  "brands": [
+    "Maybelline New York"
+  ],
+  "price_range": {
+    "min": 159,
+    "max": 2125
+  },
+  "product_folders": [
+    "Moha-Quick-Hair-Care-Combo-Shampoo-And-Serum-For-Clean-Strengthened-And-Shiny-Hair(300ml)",
+    "ThriveCo-Scalp-Clear-Shampoo-for-Dandruff-Control(250ml)",
+    "Avon-Advance-Techniques-Reconstruction-Shampoo(200ml)",
+    "Biotique-Green-Apple-Shine-&-Gloss-Shampoo-&-Conditioner(340ml)",
+    "Vaadi-Herbals-Dandruff-Defense-Lemon-Shampoo-With-Extracts-Of-Tea-Tree-Pack-Of-3(Each-350ml)",
+    "Moha-Hair-Essentials-Kit-Oil-Serum-And-Shampoo-For-Nourished-Strong-And-Healthy-Hair(3-Pcs)",
+    "Wella-Professionals-Elements-Renewing-Sulfate-&-Paraben-Free-Shampoo-With-Aloe-Vera(50ml)",
+    "ALFAPARF-MILANO-Smoothing-Shampoo-For-Dry-&-Frizzy-Hair,-Adds-Smoothness,-Sulfate-Free(250ml)",
+    "Biotique-Fresh-Henna-Colour-Protect-Shampoo-&-Conditioner(180ml)",
+    "VI-JOHN-Prakritik-Yogurt-&-Honey-Shampoo(250ml)",
+    "Mustela-Foam-Shampoo-For-Newborns-150Ml(150ml)",
+    "Beauty-Garage-K9-Triple-Detox-Shampoo(800ml)",
+    "Biotique-Soya-Protein-Intense-Repair-Shampoo-&-Conditioner(340ml)",
+    "Truth-&-Hair-Straight-Hair-Hydro-Nourish-Shampoo(180ml)",
+    "Fixderma-Cosmetic-Laboratories-Strengthening-Shampoo(200ml)",
+    "Re'equil-Hair-Fall-Control-Shampoo(250ml)",
+    "TNW-The-Natural-Wash-Onion-Oil-+-Hair-Serum-+-Amla-Shampoo",
+    "Trigaine-PH-5.5-Balanced-Shampoo-Color-&-Heat-Treated-Hair-Natural-Proteins-Vitamins-&-Bionutrients(",
+    "TNW-The-Natural-Wash-Hair-Serum-+-Amla-Shampoo",
+    "Nykaa-Hair-Rosemary-&-Niacinamide-Sulphate-Free-Shampoo---Boosts-Hair-Growth-&-Density(200ml)",
+    "She-Essentials-Anti-Hair-Fall-Shampoo-For-Hair-Growth-&-Hair-Fall-Control-For-All-Types-Of-Hair(200m",
+    "TNW-The-Natural-Wash-Onion-Oil-+-Hair-Serum-+-Banana-Shampoo"
+  ]
+}

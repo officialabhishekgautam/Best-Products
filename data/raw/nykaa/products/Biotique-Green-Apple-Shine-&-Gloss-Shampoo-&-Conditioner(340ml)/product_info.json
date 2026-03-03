@@ -1,0 +1,52 @@
+{
+  "url": "https://www.nykaa.com/biotique-bio-green-apple-fresh-daily-purifying-shampoo-conditioner-conf/p/357134?productId=357134",
+  "product_id": "357134",
+  "scraped_at": "2026-03-03T23:21:12.895511",
+  "source": "nykaa",
+  "title": "Biotique Green Apple Shine & Gloss Shampoo & Conditioner(340ml)",
+  "brand": "Maybelline New York",
+  "current_price": 284,
+  "discount_percentage": "20",
+  "rating": "1.232",
+  "images": [
+    "https://adn-static2.nykaa.com/media/wysiwyg/uiTools/menu-logo/nykaa-cosmetics.png",
+    "https://adn-static2.nykaa.com/media/wysiwyg/uiTools/menu-logo/dk.png",
+    "https://adn-static2.nykaa.com/media/wysiwyg/uiTools/menu-logo/kay-beauty.png",
+    "https://adn-static2.nykaa.com/media/wysiwyg/uiTools/menu-logo/maybelline.png",
+    "https://adn-static2.nykaa.com/media/wysiwyg/uiTools/menu-logo/lakme.png",
+    "https://adn-static2.nykaa.com/media/wysiwyg/uiTools/menu-logo/loreal-profesh.png",
+    "https://adn-static2.nykaa.com/media/wysiwyg/uiTools/menu-logo/Mac.png",
+    "https://adn-static2.nykaa.com/media/wysiwyg/uiTools/menu-logo/plum.png",
+    "https://adn-static2.nykaa.com/media/wysiwyg/uiTools/menu-logo/cetaphil.png",
+    "https://adn-static2.nykaa.com/media/wysiwyg/uiTools/menu-logo/minimalist.png"
+  ],
+  "main_image": "https://adn-static2.nykaa.com/media/wysiwyg/uiTools/menu-logo/nykaa-cosmetics.png",
+  "description": "DescriptionThis refreshing formula is blended with pure green apple extract, sea algae and centella, to purify and nourish the scalp and hair with natural minerals and proteins. Special pH balanced formula is gentle enough to use every day. Leaves hair refreshed and full of natural body and shine.Ingredients:Chinai Ghas(Gelidium amansii), Manduk parni(Centella asiatica), Shikakai(Acacia concinna), Ghritkumari(Aloevera. barbadensis), Seb(Pyrus malus), Badam tail(Prunus amygdlaus oil), Nariyal tai",
+  "ingredients": {
+    "main": [
+      "Chinai Ghas (Gelidium amansii)",
+      "Manduk parni (Centella asiatica)",
+      "Shikakai (Acacia concinna)",
+      "Ghritkumari (Aloevera. barbadensis)",
+      "Seb (Pyrus malus)",
+      "Badam tail (Prunus amygdlaus oil)",
+      "Nariyal tail (Cocos nucifera oil)",
+      "Tehsil-Paonta Sahib",
+      "Dist-Sirmour",
+      "Pin 173025 (H.P)"
+    ]
+  },
+  "in_stock": true,
+  "downloaded_images": [
+    "image_0.png",
+    "image_1.png",
+    "image_2.png",
+    "image_3.png",
+    "image_4.png",
+    "image_5.png",
+    "image_6.png",
+    "image_7.png",
+    "image_8.png",
+    "image_9.png"
+  ]
+}

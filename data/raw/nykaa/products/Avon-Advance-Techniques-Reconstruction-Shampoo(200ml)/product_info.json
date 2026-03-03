@@ -1,0 +1,50 @@
+{
+  "url": "https://www.nykaa.com/avon-advance-techniques-reconstruction-shampoo/p/15678117?productId=15678117",
+  "product_id": "15678117",
+  "scraped_at": "2026-03-03T23:19:31.313658",
+  "source": "nykaa",
+  "title": "Avon Advance Techniques Reconstruction Shampoo(200ml)",
+  "brand": "Maybelline New York",
+  "current_price": 339,
+  "discount_percentage": "15",
+  "rating": "1.232",
+  "images": [
+    "https://adn-static2.nykaa.com/media/wysiwyg/uiTools/menu-logo/nykaa-cosmetics.png",
+    "https://adn-static2.nykaa.com/media/wysiwyg/uiTools/menu-logo/dk.png",
+    "https://adn-static2.nykaa.com/media/wysiwyg/uiTools/menu-logo/kay-beauty.png",
+    "https://adn-static2.nykaa.com/media/wysiwyg/uiTools/menu-logo/maybelline.png",
+    "https://adn-static2.nykaa.com/media/wysiwyg/uiTools/menu-logo/lakme.png",
+    "https://adn-static2.nykaa.com/media/wysiwyg/uiTools/menu-logo/loreal-profesh.png",
+    "https://adn-static2.nykaa.com/media/wysiwyg/uiTools/menu-logo/Mac.png",
+    "https://adn-static2.nykaa.com/media/wysiwyg/uiTools/menu-logo/plum.png",
+    "https://adn-static2.nykaa.com/media/wysiwyg/uiTools/menu-logo/cetaphil.png",
+    "https://adn-static2.nykaa.com/media/wysiwyg/uiTools/menu-logo/minimalist.png"
+  ],
+  "main_image": "https://adn-static2.nykaa.com/media/wysiwyg/uiTools/menu-logo/nykaa-cosmetics.png",
+  "description": "Restore, repair and rejuvenate damaged hair with Advance Techniques Reconstruction Shampoo by Avon. Infused with Kera Panthenol Complex, it prevents hair from the first wash. WHAT'S TO LOVE: Hair Strengthening Ingredients: Infused with Kera Construct Panthenol Complex, it provides a protective coating over each strand to prevent damage. Restore Hair Health: The formula helps to reduce hair breakage and repair split ends. Conditions Hair: The shampoo contains a blend of conditioning elements to h",
+  "ingredients": {
+    "main": [
+      "Infused with Kera Construct Panthenol Complex",
+      "the shampoo is suitable for daily useOur Advance Techniques Absolute Nourishment is infused with Kera Panthenol Complex",
+      "it prevents hair from the first wash.Restore",
+      "quality beauty products which are primarily sold to women",
+      "Stacyjna 77",
+      "Street 08-400",
+      "Garwolin",
+      "Poland-Poland,"
+    ]
+  },
+  "in_stock": true,
+  "downloaded_images": [
+    "image_0.png",
+    "image_1.png",
+    "image_2.png",
+    "image_3.png",
+    "image_4.png",
+    "image_5.png",
+    "image_6.png",
+    "image_7.png",
+    "image_8.png",
+    "image_9.png"
+  ]
+}
